@@ -19,3 +19,22 @@ pada CodeIgniter 4 memiliki struktur yang agak berbeda dengan pendahulunya CodeI
 ![tekweb_login3](https://user-images.githubusercontent.com/62318730/87063872-1df8f200-c239-11ea-80d5-761b291abf1d.png)
 * buat **controler** untuk login
 ![tekweb_login4](https://user-images.githubusercontent.com/62318730/87063930-3a952a00-c239-11ea-8551-c6dd0a480445.png)
+* untuk **controler home** di ubah sedikit dengan menglink ke **"v_masuk"**
+![tekweb_login5](https://user-images.githubusercontent.com/62318730/87064518-0c641a00-c23a-11ea-8c65-cb11fe931a36.png)
+* selanjutnya membuat tampilan dengan tamplate tadi pada **App/view/v_login.php** dan beberapa tamplate yang di arahkan ke source folder tamplate
+![tekweb_login6](https://user-images.githubusercontent.com/62318730/87064855-78df1900-c23a-11ea-9e2d-1fac1ac29cb2.png)
+* selanjutnya membuat tampilan masuk atau home dengan tamplate tadi pada **App/view/v_masuk.php** dan beberapa tamplate yang di arahkan ke source folder tamplate
+![tekweb_login7](https://user-images.githubusercontent.com/62318730/87064992-a62bc700-c23a-11ea-84fb-e627768fbcde.png)
+
+## **Hasil Form Login CodeIgniter 4 dengn Tamplate Stisla**
+* Tampilan login
+![tekweb_output](https://user-images.githubusercontent.com/62318730/87065200-ef7c1680-c23a-11ea-82ee-8d631eb4c9fd.png)
+
+* Tampilan gagal login
+![tekweb_output1](https://user-images.githubusercontent.com/62318730/87065201-f014ad00-c23a-11ea-85d2-2b4f7d02dfa1.png)
+
+* Tampilan setelah Login
+![tekweb_output2](https://user-images.githubusercontent.com/62318730/87065189-ed19bc80-c23a-11ea-9a56-da56d5ba1c14.png)
+
+* Tampilan Logout pada dropdown profil
+![tekweb_output3](https://user-images.githubusercontent.com/62318730/87065196-eee38000-c23a-11ea-8cbc-3df624cc2073.png)
