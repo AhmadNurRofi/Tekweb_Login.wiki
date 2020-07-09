@@ -1,8 +1,8 @@
+![tekweb](https://user-images.githubusercontent.com/62318730/87064204-93fd5900-c239-11ea-86d4-2a585fa91192.png)
 pada CodeIgniter 4 memiliki struktur yang agak berbeda dengan pendahulunya CodeIgniter 3 dimana menjalankan localhost menggunakan perintah **php spark serve** dan membuka halaman dengan **http://localhost:8080**, pembuatan form login pada CodeIgniter 4 merupakan tantangan baru bagi saya dalam membuat Authentication, login & logout
 
 ## **langkah Membuat Form Login Authentication pada CodeIgniter 4**
 
-                       ![tekweb](https://user-images.githubusercontent.com/62318730/87064082-6f08e600-c239-11ea-8ab4-259db82a5a19.png)
 * mendownload **CodeIgniter 4** pada web resminya yaitu [codeigniter.com](https://codeigniter.com/download)
 * mendownload template, disini saya menggunakan tamplate dari **stisla**, yang saya download pada web [getstisla.com](https://getstisla.com/)
 * unpack semua yang sudah di download tadi dan memindahkannya pada folder c/xampp/htdocs 
