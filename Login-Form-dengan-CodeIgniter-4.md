@@ -1,4 +1,3 @@
-# **Login Form dengan CodeIgniter 4**
 pada CodeIgniter 4 memiliki struktur yang agak berbeda dengan pendahulunya CodeIgniter 3 dimana menjalankan localhost menggunakan perintah **php spark serve** dan membuka halaman dengan **http://localhost:8080**, pembuatan form login pada CodeIgniter 4 merupakan tantangan baru bagi saya dalam membuat Authentication, login & logout
 
 ## **langkah Membuat Form Login Authentication pada CodeIgniter 4**
