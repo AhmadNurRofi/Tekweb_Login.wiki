@@ -3,3 +3,6 @@ CodeIgniter 4 memiliki struktur yang agak berbeda dan memerlukan pembuatan contr
 
 ## **langkah Membuat Fitur CRUD pada CodeIgniter 4**
 
+* membuat modul agar dapat memanggil, menambah,mengubah dan menampilkan data pada database, pada modul/UserModel.php(membuat folder baru)
+![tekweb_crudcode1](https://user-images.githubusercontent.com/62318730/87264912-7b1bce80-c4eb-11ea-9cca-a59cb81a8be3.png)
+* 
