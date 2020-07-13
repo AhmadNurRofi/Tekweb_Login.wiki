@@ -17,7 +17,7 @@ pada CodeIgniter 4 memiliki struktur yang agak berbeda dengan pendahulunya CodeI
 ![tekweb_login2](https://user-images.githubusercontent.com/62318730/87063721-eee28080-c238-11ea-866f-474e8f9fdcea.png)
 * setelah semua konvigurasi koneksi db selesai, selanjutnya membuat **Model**
 ![tekweb_login3](https://user-images.githubusercontent.com/62318730/87063872-1df8f200-c239-11ea-80d5-761b291abf1d.png)
-* buat **controler** untuk login
+* buat **Controllers** untuk login
 ![tekweb_login4](https://user-images.githubusercontent.com/62318730/87063930-3a952a00-c239-11ea-8551-c6dd0a480445.png)
 * untuk **controler home** di ubah sedikit dengan menglink ke **"v_masuk"**
 ![tekweb_login5](https://user-images.githubusercontent.com/62318730/87064518-0c641a00-c23a-11ea-8c65-cb11fe931a36.png)
